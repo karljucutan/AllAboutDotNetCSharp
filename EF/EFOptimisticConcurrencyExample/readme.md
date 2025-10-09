@@ -1,0 +1,1 @@
+﻿Run this using Aspire AllAboutDotnetCsharp.AppHost as it dependes on the SQL Server and Postgres.

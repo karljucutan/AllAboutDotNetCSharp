@@ -1,0 +1,1 @@
+﻿You can run this as standalone application. This does not have dependencies.
